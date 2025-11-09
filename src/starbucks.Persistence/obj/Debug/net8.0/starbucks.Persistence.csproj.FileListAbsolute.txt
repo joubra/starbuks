@@ -1,0 +1,17 @@
+C:\starbuks\src\starbucks.Persistence\bin\Debug\net8.0\starbucks.Persistence.deps.json
+C:\starbuks\src\starbucks.Persistence\bin\Debug\net8.0\starbucks.Persistence.dll
+C:\starbuks\src\starbucks.Persistence\bin\Debug\net8.0\starbucks.Persistence.pdb
+C:\starbuks\src\starbucks.Persistence\bin\Debug\net8.0\starbucks.Domain.dll
+C:\starbuks\src\starbucks.Persistence\bin\Debug\net8.0\starbucks.Domain.pdb
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbucks.Persistence.csproj.AssemblyReference.cache
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbucks.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbucks.Persistence.AssemblyInfoInputs.cache
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbucks.Persistence.AssemblyInfo.cs
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbucks.Persistence.csproj.CoreCompileInputs.cache
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbuck.7B003056.Up2Date
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbucks.Persistence.dll
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\refint\starbucks.Persistence.dll
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbucks.Persistence.pdb
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\ref\starbucks.Persistence.dll
+C:\starbuks\src\starbucks.Persistence\bin\Debug\net8.0\starbucks.Persistence.runtimeconfig.json
+C:\starbuks\src\starbucks.Persistence\obj\Debug\net8.0\starbucks.Persistence.genruntimeconfig.cache

@@ -1,0 +1,11 @@
+C:\starbuks\src\starbucks.Domain\bin\Debug\net8.0\starbucks.Domain.deps.json
+C:\starbuks\src\starbucks.Domain\bin\Debug\net8.0\starbucks.Domain.dll
+C:\starbuks\src\starbucks.Domain\bin\Debug\net8.0\starbucks.Domain.pdb
+C:\starbuks\src\starbucks.Domain\obj\Debug\net8.0\starbucks.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\starbuks\src\starbucks.Domain\obj\Debug\net8.0\starbucks.Domain.AssemblyInfoInputs.cache
+C:\starbuks\src\starbucks.Domain\obj\Debug\net8.0\starbucks.Domain.AssemblyInfo.cs
+C:\starbuks\src\starbucks.Domain\obj\Debug\net8.0\starbucks.Domain.csproj.CoreCompileInputs.cache
+C:\starbuks\src\starbucks.Domain\obj\Debug\net8.0\starbucks.Domain.dll
+C:\starbuks\src\starbucks.Domain\obj\Debug\net8.0\refint\starbucks.Domain.dll
+C:\starbuks\src\starbucks.Domain\obj\Debug\net8.0\starbucks.Domain.pdb
+C:\starbuks\src\starbucks.Domain\obj\Debug\net8.0\ref\starbucks.Domain.dll

@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\starbuks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A06A2370-6326-4AE8-8D5B-EF91B403C0D1}|src\\starbucks.Domain\\starbucks.Domain.csproj|c:\\starbuks\\src\\starbucks.domain\\baseenity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06A2370-6326-4AE8-8D5B-EF91B403C0D1}|src\\starbucks.Domain\\starbucks.Domain.csproj|solutionrelative:src\\starbucks.domain\\baseenity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06A2370-6326-4AE8-8D5B-EF91B403C0D1}|src\\starbucks.Domain\\starbucks.Domain.csproj|c:\\starbuks\\src\\starbucks.domain\\starbucks.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A06A2370-6326-4AE8-8D5B-EF91B403C0D1}|src\\starbucks.Domain\\starbucks.Domain.csproj|solutionrelative:src\\starbucks.domain\\starbucks.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseEnity.cs",
+              "DocumentMoniker": "C:\\starbuks\\src\\starbucks.Domain\\BaseEnity.cs",
+              "RelativeDocumentMoniker": "src\\starbucks.Domain\\BaseEnity.cs",
+              "ToolTip": "C:\\starbuks\\src\\starbucks.Domain\\BaseEnity.cs*",
+              "RelativeToolTip": "src\\starbucks.Domain\\BaseEnity.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T02:09:36.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "starbucks.Domain",
+              "DocumentMoniker": "C:\\starbuks\\src\\starbucks.Domain\\starbucks.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\starbucks.Domain\\starbucks.Domain.csproj",
+              "ToolTip": "C:\\starbuks\\src\\starbucks.Domain\\starbucks.Domain.csproj",
+              "RelativeToolTip": "src\\starbucks.Domain\\starbucks.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T02:09:32.482Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
